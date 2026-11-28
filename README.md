@@ -1,0 +1,2 @@
+# .github
+Config.sponsorship.profile
